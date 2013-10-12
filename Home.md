@@ -4,8 +4,12 @@
 　気楽に気軽にFxOSのソースコードを読んでいきます。知ってることがあったら気軽に教えあいましょう。  
 　グループはこちら
 
-FxOSコードリーディング
-[https://www.facebook.com/groups/fxos.code.reading/](https://www.facebook.com/groups/fxos.code.reading/)
+*   FxOSコードリーディング  
+    *   https://www.facebook.com/groups/fxos.code.reading/
+
+###githubでは何をするの？
+　クロスリファレンスツールとして使えたらいいなとかフォークしてきたソースコードにコメントとか入れたいなとか考えてますがまだ具体的には決まってません。アイデア募集中！  
+　あとwikiでメンバのブログとか記事とかまとめます。記事が増えてきたら分類したりしていきたい。
 
 ##FxOSコードリーディングのメンバーのブログ
 *   GCG研究所 - 藪下
