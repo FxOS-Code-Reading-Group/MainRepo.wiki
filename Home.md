@@ -1,5 +1,12 @@
 #FxOSコードリーディング
 ##FxOSコードリーディングってなあに？
+　Firefox OS (以下FxOS) のソースコードを読んで話題にしたり発信しあったりするグループです。  
+　気楽に気軽にFxOSのソースコードを読んでいきます。知ってることがあったら気軽に教えあいましょう。  
+　グループはこちら
+
+FxOSコードリーディング
+[https://www.facebook.com/groups/fxos.code.reading/](https://www.facebook.com/groups/fxos.code.reading/)
+
 ##FxOSコードリーディングのメンバーのブログ
 *   GCG研究所 - 藪下
     *   http://www.gcg.bz/labo_blog/
