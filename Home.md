@@ -21,7 +21,7 @@
 ###日本語IME
 *   Firefox OSでの日本語IMEを有効にする方法 - 水城珠洲
     *   http://minashiro.net/computer/how-to-enable-japanese-ime-in-firefox-os/
-*   [Firefox OS][FxOS][Gaia] 日本語キーボードの出し方と日本語IME用の辞書の作り方
+*   [Firefox OS][FxOS][Gaia] 日本語キーボードの出し方と日本語IME用の辞書の作り方 - 藪下
     *   http://www.gcg.bz/labo_blog/?p=523
 
 ## ページ内リンク
