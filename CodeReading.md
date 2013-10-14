@@ -7,10 +7,11 @@
 ## やりかた
 ### (案募集中／暫定)
 * 読んだコードに対し、何かを残す場合の方法（コードにコメントを記入していく方式、別に書かなくてもいい。）
-1.FireFoxOSのCodeを取得
+
+1. FireFoxOSのCodeを取得
 ([Directory Map](https://github.com/FxOS-Code-Reading-Group/MainRepo/wiki/DirectoryMap)参照)
- 1.1. Githubの場合は最新の場合ソースをフォークします。
- 2.1. ○○の場合・・・・
+ 1. Githubの場合は最新の場合ソースをフォークします。
+ 2. ○○の場合・・・・
 
 2. 読んだCodeに内容、気づいたこと、その他適当にコメントを記入していきます。
 3. フォークしたソースにコメントをマージする。
