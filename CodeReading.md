@@ -17,6 +17,12 @@
 3. フォークしたソースにコメントをマージする。
 4. どこを読んでどう直したか、どこかに置く？（もしくはblog書いたりする？）
 
+## ソースコード
+[gaia(本家)](https://github.com/mozilla-b2g/gaia)
+[gaia(fork)](https://github.com/FxOS-Code-Reading-Group/gaia)
+[Gecko](http://mxr.mozilla.org/mozilla-central/source/)
+[Gonnk](https://github.com/mozilla-b2g/gonk-misc)
+
 ## リンク
 [FireFox Diagrams](https://github.com/sotaroikeda/firefox-diagrams/wiki/Firefox-Diagrams)
 
