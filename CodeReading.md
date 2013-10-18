@@ -18,10 +18,17 @@
 4. どこを読んでどう直したか、どこかに置く？（もしくはblog書いたりする？）
 
 ## ソースコード
-* [gaia(本家)](https://github.com/mozilla-b2g/gaia)
-* [gaia(fork)](https://github.com/FxOS-Code-Reading-Group/gaia)
-* [Gecko](http://mxr.mozilla.org/mozilla-central/source/)
-* [Gonnk](https://github.com/mozilla-b2g/gonk-misc)
+* [gaia(git.mozilla)](http://git.mozilla.org/)の``release/gaia.git``
+* [gaia(github)](https://github.com/mozilla-b2g/gaia)
+* [Gecko(git.mozilla)](http://git.mozilla.org/)の``release/gecko.git``
+* [Gecko(Mercurial)](http://mxr.mozilla.org/mozilla-central/source/)
+* [Gonk](https://github.com/mozilla-b2g/gonk-misc)
+
+### 補足/メモ/先人のアドバイス的なもの
+> * [b2g-manifest](https://github.com/mozilla-b2g/b2g-manifest/blob/master/base-jb.xml)
+> * Geckoに関しては、hg.mozilla.orgのミラーになってるんじゃないかなあ。
+> * gaiaがgit.mozilla.org/release/gaia.gitから、geckoがgit.mozilla.org/release/gecko.gitから来てる
+> * mozilla-central(Mercurial)だと、gecko27のコードなんで、FirefoxOSのリリースリビジョンとの比較には向かないと思います。たぶん
 
 ## リンク
 [FireFox Diagrams](https://github.com/sotaroikeda/firefox-diagrams/wiki/Firefox-Diagrams)
