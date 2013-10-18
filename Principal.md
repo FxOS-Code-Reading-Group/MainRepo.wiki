@@ -1,5 +1,4 @@
 # Principalとは！
-* セキュリティポリシーを表現するもの
 * [mozilaサイトの説明](https://developer.mozilla.org/en-US/docs/Security_check_basics)
 
 
