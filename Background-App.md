@@ -2,7 +2,7 @@
 ##1.1? v1-train?の頃
 ###バックグラウンドアプリが管理される仕組み
 ####バックグラウンドサービスのイベント処理
-${B2G}/gaia/apps/system/js/background_service.js
+*   ${B2G}/gaia/apps/system/js/background_service.js
     window.addEventListener('mozbrowseropenwindow', function bsm_winopen(evt) {
     window.addEventListener('mozbrowserclose', function bsm_winclose(evt) { 
     window.addEventListener('mozbrowsererror', function bsm_winclose(evt) {
