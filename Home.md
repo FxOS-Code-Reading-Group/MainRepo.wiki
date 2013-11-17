@@ -2,14 +2,16 @@
 ##FxOSコードリーディングってなあに？
 　Firefox OS (以下FxOS) のソースコードを読んで話題にしたり発信しあったりするグループです。  
 　気楽に気軽にFxOSのソースコードを読んでいきます。知ってることがあったら気軽に教えあいましょう。  
-　グループはこちら
 
 *   FxOSコードリーディング  
     *   https://www.facebook.com/groups/fxos.code.reading/
+*   いつものチャット
+    *   http://tlk.io/fxoscodereading
 
 ###githubでは何をするの？
 　クロスリファレンスツールとして使えたらいいなとかフォークしてきたソースコードにコメントとか入れたいなとか考えてますがまだ具体的には決まってません。アイデア募集中！  
 　あとwikiでメンバのブログとか記事とかまとめます。記事が増えてきたら分類したりしていきたい。
+　issueはスレッド掲示板のつもりで使ってもらっていいです。グループ入ってないからグループに投稿できないけどソースコード読んでみたから話したいとかあればissue立ててください。
 
 ##FxOSコードリーディングのメンバーのブログ
 *   GCG研究所 - 藪下
@@ -31,3 +33,5 @@
 ## メモというか仮置き場
 1. [memo_LocalStrage関連(gecko)](https://github.com/FxOS-Code-Reading-Group/MainRepo/wiki/LocalStrage)
 2. [memo_Principal](https://github.com/FxOS-Code-Reading-Group/MainRepo/wiki/Principal)
+3. [デバッグ情報をストリップさせたくないのに.mozconfigが効かないから調べてみたメモ](https://github.com/FxOS-Code-Reading-Group/MainRepo/wiki/.mozconfig-in-depth)
+4. [バックグラウンドタスクとか](https://github.com/FxOS-Code-Reading-Group/MainRepo/wiki/Background-App)
