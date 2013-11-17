@@ -26,6 +26,10 @@
 *   [Firefox OS][FxOS][Gaia] 日本語キーボードの出し方と日本語IME用の辞書の作り方 - 藪下
     *   http://www.gcg.bz/labo_blog/?p=523
 
+### Alcatel One Touch Fireとか
+*   Alcatel One Touch Fire Hacking (Mini)Guideの間違っているかもしれない機械訳+αな文書 
+    *   http://minashiro.net/computer/documents-machine-translation-a-that-might-be-wrong-mini-guide-alcatel-one-touch-fire-hacking/
+
 ## ページ内リンク
 1. [FireFoxOSCodeReading虎の巻](https://github.com/FxOS-Code-Reading-Group/MainRepo/wiki/CodeReading)
 2. [DirectoryMAP](https://github.com/FxOS-Code-Reading-Group/MainRepo/wiki/DirectoryMap)
