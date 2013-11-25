@@ -27,7 +27,7 @@
 
 ####パーミッションいるかも？
 *   ${B2G}/gaia/apps/system/js/background_service.js
-    var hasBackgroundPermission = function bsm_checkPermssion(app) {
+    *   var hasBackgroundPermission = function bsm_checkPermssion(app) {
 
 　で
 
