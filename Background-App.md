@@ -55,8 +55,9 @@
 　多分FxOS1.2ぐらいまでは動く。
 
 ##現在
-　前述のbackground_service.jsもBackgroundServiceManagerもさっぱり消えた。  
-　このあたりのCommitとBugzillaっぽい。
+　<del>前述のbackground_service.jsもBackgroundServiceManagerもさっぱり消えた。  
+　このあたりのCommitとBugzillaっぽい。</del>  
+　消えてなかった。
 
 *   https://github.com/mozilla-b2g/gaia/commit/7f27d41a9202f9390c5e09475fe03fc7f3e77b83
 *   https://bugzilla.mozilla.org/show_bug.cgi?id=866174
