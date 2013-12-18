@@ -12,13 +12,13 @@
 
 　applicationinstallのリスナ内で
 
-``` javascript backgorund_service.js
+```javascript:backgorund_service.js
     var app = evt.detail.application;
 ```
 
 　なappで
 
-``` javascript backgorund_service.js
+```javascript:backgorund_service.js
     var url = origin + app.manifest.background_page;
     open(manifestURL, AUTO_OPEN_BG_PAGE_NAME, url);
 ```
@@ -39,13 +39,13 @@
 
 　で
 
-``` javascript backgorund_service.js
+```javascript:backgorund_service.js
     var mozPerms = navigator.mozPermissionSettings;
 ```
 
 　パーミッションを取ってきて
 
-``` javascript backgorund_service.js
+```javascript:backgorund_service.js
     var value = mozPerms.get('backgroundservice', app.manifestURL,
                              app.origin, false);
  
@@ -80,7 +80,7 @@
 *   framesに入るのはiframe
     *   以下のようなオブジェクトが入ってるっぽい
 
-``` javascript background_service.js
+```javascript:background_service.js
 frame: {
   'mozbrowser': 'mozbrowser',
   'mozapp': manifestURL, // アプリのマニフェストのURL
@@ -97,7 +97,7 @@ frame: {
 
 *   更にsystemアプリのbodyに入ってる
 
-``` javascript background_service.js
+```javascript:background_service.js
 
     document.body.appendChild(frame);
 
