@@ -12,12 +12,16 @@
 
 　applicationinstallのリスナ内で
 
+``` javascript backgorund_service.js
     var app = evt.detail.application;
+```
 
 　なappで
 
+``` javascript backgorund_service.js
     var url = origin + app.manifest.background_page;
     open(manifestURL, AUTO_OPEN_BG_PAGE_NAME, url);
+```
 
 　な感じの処理をしている。  
 　->app.manifest.background_pageは何者か。
@@ -35,14 +39,18 @@
 
 　で
 
+``` javascript backgorund_service.js
     var mozPerms = navigator.mozPermissionSettings;
+```
 
 　パーミッションを取ってきて
 
+``` javascript backgorund_service.js
     var value = mozPerms.get('backgroundservice', app.manifestURL,
                              app.origin, false);
  
     return (value === 'allow');
+```
 
 　してる。
 
@@ -65,3 +73,33 @@
 
 *   https://github.com/mozilla-b2g/gaia/commit/7f27d41a9202f9390c5e09475fe03fc7f3e77b83
 *   https://bugzilla.mozilla.org/show_bug.cgi?id=866174
+
+### backgorund_service.js
+
+*   framesにbackgroundserviceを持つアプリを集めている
+*   framesに入るのはiframe
+    *   以下のようなオブジェクトが入ってるっぽい
+
+``` javascript background_service.js
+frame: {
+  'mozbrowser': 'mozbrowser',
+  'mozapp': manifestURL, // アプリのマニフェストのURL
+  'name': name, // アプリ名
+  'remote': true,
+  'src': url, // バックグラウンド動作するHTMLのURL
+  'className': 'backgroundWindow',
+  'dataset': {
+    'frameType': 'background',
+    'frameName': name
+  }
+}
+```
+
+*   更にsystemアプリのbodyに入ってる
+
+``` javascript background_service.js
+
+    document.body.appendChild(frame);
+
+```
+
