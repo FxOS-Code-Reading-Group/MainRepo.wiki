@@ -651,11 +651,16 @@ nsEventDispatcher::Dispatch(nsISupports* aTarget,
 }
 ```
 
+### イベントディスパッチまとめ
+
 *   時間切れで追いきれてませんがざっくり見た感じ
-    *   イベントのオブジェクトを作る
-    *   送信先のリストを作る
-        *   対象のDOM要素から親へ親へたどってる？
-            *   教えてエライ人！
+    *   カスタムイベントのオブジェクトからDispatchCustomEventされると
+    *   nsGlobalWindowを経由してnsEventDispatcherのDispatchEventまで流れてくる
+    *   nsEventDispatcher::DispatchEventでは
+        *   イベントのオブジェクトを作る
+        *   送信先のリストを作る
+            *   対象のDOM要素から親へ親へたどってる？
+                *   教えてエライ人！
 
 ```cpp:gecko/content/events/src/nsEventDispatcher.cpp
         rv = topEtci->HandleEventTargetChain(postVisitor,
@@ -666,7 +671,7 @@ nsEventDispatcher::Dispatch(nsISupports* aTarget,
                                              &pusher);
 ```
 
-    *   でpostVisitorに詰めた配信対象のDOM要素に対してイベントオブジェクトを投げつけていくはず
-        *   教えてエライ人！
+        *   でpostVisitorに詰めた配信対象のDOM要素に対してイベントオブジェクトを投げつけていくはず
+            *   教えてエライ人！
     *   mozbrowseropenwindow以外のイベントが見つからないけどカスタムイベントじゃないから？
         *   教えてエライ人！
