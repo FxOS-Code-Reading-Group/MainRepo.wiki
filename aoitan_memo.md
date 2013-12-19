@@ -62,13 +62,13 @@
 *   systemアプリが起動するときにbackground_service.jsのBackgroundServiceManagerがwidnowオブジェクトにいくつかイベントを登録する
     *   ${B2G}/gaia/apps/system/js/background_service.js
 
-```
+        ```
         window.addEventListener('mozbrowseropenwindow', function bsm_winopen(evt) {
         window.addEventListener('mozbrowserclose', function bsm_winclose(evt) { 
         window.addEventListener('mozbrowsererror', function bsm_winclose(evt) {
         window.addEventListener('applicationinstall', function bsm_oninstall(evt) {
         window.addEventListener('applicationuninstall', function bsm_oninstall(evt) {
-```
+        ```
 
 ### manifestからいろいろ読み込む
 
@@ -164,13 +164,14 @@ nsGlobalWindow::AddEventListener(const nsAString& aType,
 
         *   要するにイベントリスナマネージャとやらにAddEventListenerしている
 
-```cpp:gecko/content/events/src/nsEventListenerManager.cpp
+            ```cpp:gecko/content/events/src/nsEventListenerManager.cpp
 void
 nsEventListenerManager::AddEventListener(nsIDOMEventListener *aListener,
                                          uint32_t aType,
                                          nsIAtom* aTypeAtom,
                                          int32_t aFlags,
                                          bool aHandler)
+            ```
 
 ### nsEventListenerManager
 
