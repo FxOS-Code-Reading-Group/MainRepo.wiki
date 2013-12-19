@@ -671,6 +671,7 @@ nsEventDispatcher::Dispatch(nsISupports* aTarget,
                                              &pusher);
 ```
 
+*
         *   でpostVisitorに詰めた配信対象のDOM要素に対してイベントオブジェクトを投げつけていくはず
             *   教えてエライ人！
     *   mozbrowseropenwindow以外のイベントが見つからないけどカスタムイベントじゃないから？
