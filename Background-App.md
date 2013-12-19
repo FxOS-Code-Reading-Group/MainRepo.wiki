@@ -661,16 +661,15 @@ nsEventDispatcher::Dispatch(nsISupports* aTarget,
         *   送信先のリストを作る
             *   対象のDOM要素から親へ親へたどってる？
                 *   教えてエライ人！
-         *   
 
-```cpp:gecko/content/events/src/nsEventDispatcher.cpp
+            ```cpp:gecko/content/events/src/nsEventDispatcher.cpp
         rv = topEtci->HandleEventTargetChain(postVisitor,
                                              NS_EVENT_FLAG_BUBBLE |
                                              NS_EVENT_FLAG_CAPTURE,
                                              aCallback,
                                              false,
                                              &pusher);
-```
+            ```
 
         *   でpostVisitorに詰めた配信対象のDOM要素に対してイベントオブジェクトを投げつけていくはず
             *   教えてエライ人！
