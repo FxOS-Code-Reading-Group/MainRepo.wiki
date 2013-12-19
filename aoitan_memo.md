@@ -244,7 +244,7 @@ nsEventListenerManager::AddEventListener(nsIDOMEventListener *aListener,
 
 *   こんなかんじでDispatchが呼ばれて
 
-```cpp:gecko/content/events/src/nsEventDispatcher.cpp
+    ```cpp:gecko/content/events/src/nsEventDispatcher.cpp
 /* static */ nsresult
 nsEventDispatcher::Dispatch(nsISupports* aTarget,
                             nsPresContext* aPresContext,
@@ -256,7 +256,7 @@ nsEventDispatcher::Dispatch(nsISupports* aTarget,
 {
     めっちゃ長い！
 }
-```
+    ```
 
 
 #### イベントディスパッチまとめ
