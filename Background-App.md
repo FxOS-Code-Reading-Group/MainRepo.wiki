@@ -661,6 +661,7 @@ nsEventDispatcher::Dispatch(nsISupports* aTarget,
         *   送信先のリストを作る
             *   対象のDOM要素から親へ親へたどってる？
                 *   教えてエライ人！
+        *   以下のコードでpostVisitorに詰めた配信対象のDOM要素に対してイベントオブジェクトを投げつけていくはず
 
             ```cpp:gecko/content/events/src/nsEventDispatcher.cpp
         rv = topEtci->HandleEventTargetChain(postVisitor,
@@ -671,7 +672,6 @@ nsEventDispatcher::Dispatch(nsISupports* aTarget,
                                              &pusher);
             ```
 
-        *   でpostVisitorに詰めた配信対象のDOM要素に対してイベントオブジェクトを投げつけていくはず
             *   教えてエライ人！
     *   mozbrowseropenwindow以外のイベントが見つからないけどカスタムイベントじゃないから？
         *   教えてエライ人！
