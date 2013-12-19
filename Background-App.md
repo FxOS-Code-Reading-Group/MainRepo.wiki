@@ -80,7 +80,7 @@
 *   framesに入るのはiframe
     *   以下のようなオブジェクトが入ってるっぽい
 
-```javascript:background_service.js
+```javascript
 frame: {
   'mozbrowser': 'mozbrowser',
   'mozapp': manifestURL, // アプリのマニフェストのURL
@@ -98,15 +98,13 @@ frame: {
 *   更にsystemアプリのbodyに入ってる
 
 ```javascript:background_service.js
-
     document.body.appendChild(frame);
-
 ```
 
 ----
 
-# Gecko勉強会なのにGaiaしか見てないと怒られそうなので
-## addEventListenerを追いかけてみる
+## Gecko勉強会なのにGaiaしか見てないと怒られそうなので
+### addEventListenerを追いかけてみる
 
 ```js:gaia/apps/system/js/background_service.js
     window.addEventListener('mozbrowseropenwindow', function bsm_winopen(evt) {
@@ -670,4 +668,5 @@ nsEventDispatcher::Dispatch(nsISupports* aTarget,
 
     *   でpostVisitorに詰めた配信対象のDOM要素に対してイベントオブジェクトを投げつけていくはず
         *   教えてエライ人！
-
+    *   mozbrowseropenwindow以外のイベントが見つからないけどカスタムイベントじゃないから？
+        *   教えてエライ人！
