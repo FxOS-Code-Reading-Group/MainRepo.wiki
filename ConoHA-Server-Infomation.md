@@ -1,6 +1,6 @@
 # ConoHa Server Infomation
 
-## Git Version管理をyumからソース取得に
+## Git yumからソースで手動取得に
 
  + とりあえずyumのアップデートがアレなので、最新(1.8系）にする。
 
