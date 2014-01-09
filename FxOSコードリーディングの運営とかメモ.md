@@ -37,6 +37,8 @@
     *   Open Grok にしむらさんAI Issue #6
     *   appMaker さかまきさんAI Issue #7
     *   b2gビルド 藪下AI Issue #8
+*   ConoHaってポート制限ある？ さかまきさん
+    *   調べて返答する 藪下 #11
 
 ## なんかめこさん忙しそうなんですけど。。。
 
