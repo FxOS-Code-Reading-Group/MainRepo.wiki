@@ -144,3 +144,5 @@
 *   ひらとりさん
     *   セキュリティー関係
 
+過去の登壇内容（モバイルクリエイターズ（仮））
+https://sites.google.com/site/mcreatorjp/home/materials/firefox-os
