@@ -38,7 +38,7 @@
     *   appMaker さかまきさんAI Issue #7
     *   b2gビルド 藪下AI Issue #8
 *   ConoHaってポート制限ある？ さかまきさん
-    *   調べて返答する 藪下 [https://github.com/FxOS-Code-Reading-Group/MainRepo/issues/11](#11)
+    *   調べて返答する 藪下 [#11](https://github.com/FxOS-Code-Reading-Group/MainRepo/issues/11)
 
 ## なんかめこさん忙しそうなんですけど。。。
 
