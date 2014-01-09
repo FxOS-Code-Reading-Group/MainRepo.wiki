@@ -3,7 +3,7 @@
 
 *   Mozilla Officeの都合聞く
     *   最悪二月頭ぐらい
-    *   にしむらさんAI Issue #9 #10
+    *   にしむらさんAI Issue [#9](https://github.com/FxOS-Code-Reading-Group/MainRepo/issues/9) [#10](https://github.com/FxOS-Code-Reading-Group/MainRepo/issues/10)
 
 ## ミートアップイベントの運営について
 
@@ -32,11 +32,11 @@
 
 *   ドメイン取らなきゃ
     *   浅井さんがFxOS.orgあたりのサブドメイン使っていいって言ってた気がするので検討
-    *   サブドメインの話聞く 藪下AI Issue #4
+    *   サブドメインの話聞く 藪下AI Issue [#4](https://github.com/FxOS-Code-Reading-Group/MainRepo/issues/4)
 *   そろそろ仕事しろ
-    *   Open Grok にしむらさんAI Issue #6
-    *   appMaker さかまきさんAI Issue #7
-    *   b2gビルド 藪下AI Issue #8
+    *   Open Grok にしむらさんAI Issue [#6](https://github.com/FxOS-Code-Reading-Group/MainRepo/issues/6)
+    *   appMaker さかまきさんAI Issue [#7](https://github.com/FxOS-Code-Reading-Group/MainRepo/issues/7)
+    *   b2gビルド 藪下AI Issue [#8](https://github.com/FxOS-Code-Reading-Group/MainRepo/issues/8)
 *   ConoHaってポート制限ある？ さかまきさん
     *   調べて返答する 藪下 [#11](https://github.com/FxOS-Code-Reading-Group/MainRepo/issues/11)
 
@@ -67,7 +67,7 @@
 ## 加藤さんのMoz2Dの話の続きどこかで
 
 *   ってにしむらさんが言ってたのでなんか適当にねじ込んでください
-    *   予定調整 にしむらさんAI Issue #5
+    *   予定調整 にしむらさんAI Issue [#5](https://github.com/FxOS-Code-Reading-Group/MainRepo/issues/5)
 
 ## いろいろ決まってなくて議論したいことは
 
