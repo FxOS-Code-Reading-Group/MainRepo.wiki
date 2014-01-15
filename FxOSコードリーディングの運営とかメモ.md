@@ -1,17 +1,18 @@
 # さかまきさんとの密談＋三者会談メモ
 ## 新年会っていうか一月開催やりたい
 
-*   Mozilla Officeの都合聞く
+- [x] Mozilla Officeの都合聞く [#9](https://github.com/FxOS-Code-Reading-Group/MainRepo/issues/9)
     *   最悪二月頭ぐらい
-    *   にしむらさんAI Issue [#9](https://github.com/FxOS-Code-Reading-Group/MainRepo/issues/9) [#10](https://github.com/FxOS-Code-Reading-Group/MainRepo/issues/10)
+    *   にしむらさんAI
+- [ ] ATND建てる [#10](https://github.com/FxOS-Code-Reading-Group/MainRepo/issues/10)
 
 ## ミートアップイベントの運営について
 
 *   先まで日程を決めておいて各作業をリマインドしたい
-    *   適当なリマインダを用意する
-    *   運営関係者をそこに突っ込む
-    *   事務作業的なこととかを手順化したい
-        *   ワークフローを整理して作業を誰にでも渡せるようにする
+    - [x] 適当なリマインダを用意する
+    - [x] 運営関係者をそこに突っ込む
+    - [ ] 事務作業的なこととかを手順化したい
+        - [ ] ワークフローを整理して作業を誰にでも渡せるようにする
         *   この仕組みというか運用はFxOS勉強会とかGecko勉強会にもフィードバックできるといいかな
 *   ざっくりした案
     *   日程(候補)を三か月分か半年分か決めておく
@@ -30,22 +31,26 @@
 
 ## ConoHaの運用
 
-*   ドメイン取らなきゃ
+- [ ]ドメイン取らなきゃ
     *   浅井さんがFxOS.orgあたりのサブドメイン使っていいって言ってた気がするので検討
-    *   サブドメインの話聞く 藪下AI Issue [#4](https://github.com/FxOS-Code-Reading-Group/MainRepo/issues/4)
+    - [x] サブドメインの話聞く 藪下AI Issue [#4](https://github.com/FxOS-Code-Reading-Group/MainRepo/issues/4)
 *   そろそろ仕事しろ
-    *   Open Grok にしむらさんAI Issue [#6](https://github.com/FxOS-Code-Reading-Group/MainRepo/issues/6)
-    *   appMaker さかまきさんAI Issue [#7](https://github.com/FxOS-Code-Reading-Group/MainRepo/issues/7)
-    *   b2gビルド 藪下AI Issue [#8](https://github.com/FxOS-Code-Reading-Group/MainRepo/issues/8)
+    - [ ] Open Grok にしむらさんAI Issue [#6](https://github.com/FxOS-Code-Reading-Group/MainRepo/issues/6)
+    - [ ] appMaker さかまきさんAI Issue [#7](https://github.com/FxOS-Code-Reading-Group/MainRepo/issues/7)
+    - [ ] b2gビルド 藪下AI Issue [#8](https://github.com/FxOS-Code-Reading-Group/MainRepo/issues/8)
 *   ConoHaってポート制限ある？ さかまきさん
-    *   調べて返答する 藪下 [#11](https://github.com/FxOS-Code-Reading-Group/MainRepo/issues/11)
+    - [x] 調べて返答する 藪下 [#11](https://github.com/FxOS-Code-Reading-Group/MainRepo/issues/11)
+    *   FW開けないといけないのでIssue立てて藪下まで依頼すること
 
 ## なんかめこさん忙しそうなんですけど。。。
 
 *   なんかHTML5j方面でいそがしそうなのでFxOS勉強会とGecko勉強会の作業で巻き取れるところは巻き取る
-    *   会場確保
+    - [x] 会場確保
         *   打診中
-    *   ざっくりした企画はあるみたいなのでそれに沿ったスピーカの確保
+        *   GMOさん確保済み
+    - [x] ざっくりした企画はあるみたいなのでそれに沿ったスピーカの確保
+        *   かっしー先生がやるみたい
+    - [x] ATND立てる
 *   ここら辺もうちょっと詳しく話してるけど勉強会詳細を隠ぺいするためざっくりメモ
 
 ## 巻き込む人
@@ -67,7 +72,7 @@
 ## 加藤さんのMoz2Dの話の続きどこかで
 
 *   ってにしむらさんが言ってたのでなんか適当にねじ込んでください
-    *   予定調整 にしむらさんAI Issue [#5](https://github.com/FxOS-Code-Reading-Group/MainRepo/issues/5)
+    - [ ] 予定調整 にしむらさんAI Issue [#5](https://github.com/FxOS-Code-Reading-Group/MainRepo/issues/5)
 
 ## いろいろ決まってなくて議論したいことは
 
@@ -88,6 +93,7 @@
         *   読まれてないかも。。。
 
 ## 勉強会の運営一般
+
 *   これをどこまでにやるみたいな指針があるといいかも
     *   この辺はリマインダの話ともどもどれぐらいのスケジュール感がよさそうか議論の余地あり
     *   HTML5ｊの場合
@@ -149,3 +155,4 @@
 
 過去の登壇内容（モバイルクリエイターズ（仮））
 https://sites.google.com/site/mcreatorjp/home/materials/firefox-os
+
