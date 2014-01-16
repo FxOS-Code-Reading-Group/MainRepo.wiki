@@ -39,3 +39,4 @@
 2. [memo_Principal](https://github.com/FxOS-Code-Reading-Group/MainRepo/wiki/Principal)
 3. [デバッグ情報をストリップさせたくないのに.mozconfigが効かないから調べてみたメモ](https://github.com/FxOS-Code-Reading-Group/MainRepo/wiki/.mozconfig-in-depth)
 4. [バックグラウンドタスクとか](https://github.com/FxOS-Code-Reading-Group/MainRepo/wiki/Background-App)
+5. [DataStore API](https://github.com/FxOS-Code-Reading-Group/MainRepo/wiki/DataStore-API)
