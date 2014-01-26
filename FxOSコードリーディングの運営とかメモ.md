@@ -4,7 +4,7 @@
 - [x] Mozilla Officeの都合聞く [#9](https://github.com/FxOS-Code-Reading-Group/MainRepo/issues/9)
     *   最悪二月頭ぐらい
     *   にしむらさんAI
-- [ ] ATND建てる [#10](https://github.com/FxOS-Code-Reading-Group/MainRepo/issues/10)
+- [x] ATND建てる [#10](https://github.com/FxOS-Code-Reading-Group/MainRepo/issues/10)
 
 ## ミートアップイベントの運営について
 
@@ -34,6 +34,7 @@
 - [ ]ドメイン取らなきゃ
     *   浅井さんがFxOS.orgあたりのサブドメイン使っていいって言ってた気がするので検討
     - [x] サブドメインの話聞く 藪下AI Issue [#4](https://github.com/FxOS-Code-Reading-Group/MainRepo/issues/4)
+    − [ ] サブドメイン決める
 *   そろそろ仕事しろ
     - [ ] Open Grok にしむらさんAI Issue [#6](https://github.com/FxOS-Code-Reading-Group/MainRepo/issues/6)
     - [ ] appMaker さかまきさんAI Issue [#7](https://github.com/FxOS-Code-Reading-Group/MainRepo/issues/7)
@@ -73,6 +74,8 @@
 
 *   ってにしむらさんが言ってたのでなんか適当にねじ込んでください
     - [ ] 予定調整 にしむらさんAI Issue [#5](https://github.com/FxOS-Code-Reading-Group/MainRepo/issues/5)
+        *   Gecko勉強会でやる
+        *   2/28辺りにしたいけどOSCとかぶるので調整
 
 ## いろいろ決まってなくて議論したいことは
 
