@@ -168,14 +168,14 @@ https://sites.google.com/site/mcreatorjp/home/materials/firefox-os
         *   未着手
     *   備考
         *   休日開催
-*   2014/02/??
+*   2014/03/??
     *   担当
         *   ひらとり
     *   進捗
         *   未着手
     *   備考
         *   平日開催
-*   2014/02/??
+*   2014/04/??
     *   担当
         *   さかまき
     *   進捗
