@@ -31,14 +31,14 @@
 
 ## ConoHaの運用
 
-- [ ]ドメイン取らなきゃ
+- [x]ドメイン取らなきゃ
     *   浅井さんがFxOS.orgあたりのサブドメイン使っていいって言ってた気がするので検討
     - [x] サブドメインの話聞く 藪下AI Issue [#4](https://github.com/FxOS-Code-Reading-Group/MainRepo/issues/4)
-    − [ ] サブドメイン決める
+    - [x] サブドメイン決める
 *   そろそろ仕事しろ
-    - [ ] Open Grok にしむらさんAI Issue [#6](https://github.com/FxOS-Code-Reading-Group/MainRepo/issues/6)
-    - [ ] appMaker さかまきさんAI Issue [#7](https://github.com/FxOS-Code-Reading-Group/MainRepo/issues/7)
-    - [ ] b2gビルド 藪下AI Issue [#8](https://github.com/FxOS-Code-Reading-Group/MainRepo/issues/8)
+    - [x] Open Grok にしむらさんAI Issue [#6](https://github.com/FxOS-Code-Reading-Group/MainRepo/issues/6)
+    - [x] appMaker さかまきさんAI Issue [#7](https://github.com/FxOS-Code-Reading-Group/MainRepo/issues/7)
+    - [x] b2gビルド 藪下AI Issue [#8](https://github.com/FxOS-Code-Reading-Group/MainRepo/issues/8)
 *   ConoHaってポート制限ある？ さかまきさん
     - [x] 調べて返答する 藪下 [#11](https://github.com/FxOS-Code-Reading-Group/MainRepo/issues/11)
     *   FW開けないといけないのでIssue立てて藪下まで依頼すること
@@ -59,6 +59,7 @@
 *   さかまきさん
 *   めこさん
 *   にしむらさん
+*   ひらとりさん
 *   藪下
 
 ## FxOSコードリーディングミートアップの方針
@@ -73,7 +74,7 @@
 ## 加藤さんのMoz2Dの話の続きどこかで
 
 *   ってにしむらさんが言ってたのでなんか適当にねじ込んでください
-    - [ ] 予定調整 にしむらさんAI Issue [#5](https://github.com/FxOS-Code-Reading-Group/MainRepo/issues/5)
+    - [x] 予定調整 にしむらさんAI Issue [#5](https://github.com/FxOS-Code-Reading-Group/MainRepo/issues/5)
         *   Gecko勉強会でやる
         *   2/28辺りにしたいけどOSCとかぶるので調整
 
@@ -163,7 +164,7 @@ https://sites.google.com/site/mcreatorjp/home/materials/firefox-os
 
 |開催日時  |担当    |進捗  |備考          |
 |:--------:|:------:|:-----|:-------------|
-|2014/02/??|藪下    |未着手|休日開催      |
-|2014/03/??|ひらとり|未着手|平日開催      |
-|2014/04/??|さかまき|未着手|平日開催(未定)|
+|2014/02/22|藪下    |募集中|休日開催      |
+|2014/03/??|ひらとり|日程調整|平日開催      |
+|2014/04/??|さかまき|打診中|平日開催(未定)|
 
