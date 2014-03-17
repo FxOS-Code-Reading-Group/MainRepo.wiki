@@ -169,3 +169,5 @@ https://sites.google.com/site/mcreatorjp/home/materials/firefox-os
 |2014/04/??|さかまき|打診中|平日開催(未定)|
 |2014/05/??|にしむらさん|打診中|(未定)|
 
+### ミートアップ開催時のフォーマット
+FxOSコードリーディングミートアップ＃９９９
