@@ -1,4 +1,8 @@
-# Firefox OS コードリーディング入門ノウハウ
+# コードリーディング入門ノウハウ
+
+## このページの短縮 URL
+# https://goo.gl/7Po36g
+
 
 ## そもそも Firefox OS って何だっけ？...な場合
 このあたりを一通り読んで概念を理解しとくと良いかも。
@@ -50,10 +54,10 @@
 
 - OpenGrok＠FxOSコードリーディング
   - http://reading.fxos.org/source/
-  - ビルドすることで生成されるファイルもインデックスされている。
-  - idl バイディングとか追うのに役立つ。...けど、追おうと思わないほうが幸せらしい。
+  - ビルドすることで生成されるファイルもインデックスされてる。
+  - idl バイディングとか追うのに役立つ...けど、追おうと思わないほうが幸せらしい。
 
-## アプリを作る人が見ると良さそうな所
+## アプリ作る人が見ると良さそうな所
 - WebIDL
   - WebAPI のインターフェース定義
   - http://mxr.mozilla.org/mozilla-central/source/dom/webidl/
@@ -74,23 +78,26 @@
 やみくもに読むよりアーキテクチャを把握しておいたほうが楽。
 
 - (ネ申)  [『Firefox OSアーキテクチャクイックツアー』](https://prezi.com/dxbgeptaxqtb/firefox-os/)  by 藪下さん
-- (ネ申)  [各種アーキテクチャ図](https://github.com/sotaroikeda/firefox-diagrams/wiki/Firefox-Diagrams) by 池田さん
-- [system アプリ](http://www.slideshare.net/YiFanLiao/system-browser)
+- (ネ申)  ["Firefox Diagrams"](https://github.com/sotaroikeda/firefox-diagrams/wiki/Firefox-Diagrams) by 池田さん ... 各種アーキテクチャ図
+- ["System browser"](http://www.slideshare.net/YiFanLiao/system-browser) ... system アプリの解説。
 
 ## ソースの落とし方
-- Gaia だけ
+- Gaia だけ (30分位で行ける)
 
   ```
   git clone https://github.com/mozilla-b2g/gaia.git`
   ```
 
-- 全体
+- コード全体 (一晩寝かせましょう)
+  - [Firefox OS ビルドの必要条件](https://developer.mozilla.org/ja/docs/Mozilla/Boot_to_Gecko/B2G_build_prerequisites)で先に環境を整える。
+  - https://developer.mozilla.org/ja/docs/Mozilla/Boot_to_Gecko/Preparing_for_your_first_B2G_build
 
   ```
   git clone git://github.com/mozilla-b2g/B2G.git
   cd B2G
   ./config.sh flame
   ```
+
 
 ## 動的解析（デバッグ）
 ややこしいものは動かして調べたほうが早い。
