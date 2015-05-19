@@ -85,7 +85,7 @@
 - Gaia だけ (30分位で行ける？)
 
   ```
-  git clone https://github.com/mozilla-b2g/gaia.git`
+  git clone https://github.com/mozilla-b2g/gaia.git
   ```
 
 - コード全体 (一晩寝かせましょう)
