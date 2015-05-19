@@ -8,11 +8,11 @@
 このあたりを一通り読んで概念を理解しとくと良いかも。
 
 - [『つくろう！Firefox OS アプリ』](http://www.slideshare.net/chikoski/firefox-os-43867933) by 清水さん
-- [『パッケージ型アプリ』@MDN](https://developer.mozilla.org/ja/Apps/Packaged_apps)
-- [『マニフェスト』@MDN](https://developer.mozilla.org/ja/Apps/Manifest)
-- [『WebAPI』@MDN](https://developer.mozilla.org/ja/docs/WebAPI)
-- [『パーミッション』@MDN](https://developer.mozilla.org/ja/Apps/App_permissions)
-- [『Web Activity』@MDN](https://developer.mozilla.org/ja/docs/Web/API/Web_Activities)
+- [『パッケージ型アプリ』](https://developer.mozilla.org/ja/Apps/Packaged_apps)@MDN
+- [『マニフェスト』](https://developer.mozilla.org/ja/Apps/Manifest)@MDN
+- [『WebAPI』](https://developer.mozilla.org/ja/docs/WebAPI)@MDN
+- [『パーミッション』](https://developer.mozilla.org/ja/Apps/App_permissions)@MDN
+- [『Web Activity』](https://developer.mozilla.org/ja/docs/Web/API/Web_Activities)@MDN
 
 ## どこを読む？
 - Gaia
@@ -82,15 +82,14 @@
 - ["System browser"](http://www.slideshare.net/YiFanLiao/system-browser) ... system アプリの解説。
 
 ## ソースの落とし方
-- Gaia だけ (30分位で行ける)
+- Gaia だけ (30分位で行ける？)
 
   ```
   git clone https://github.com/mozilla-b2g/gaia.git`
   ```
 
 - コード全体 (一晩寝かせましょう)
-  - [Firefox OS ビルドの必要条件](https://developer.mozilla.org/ja/docs/Mozilla/Boot_to_Gecko/B2G_build_prerequisites)で先に環境を整える。
-  - https://developer.mozilla.org/ja/docs/Mozilla/Boot_to_Gecko/Preparing_for_your_first_B2G_build
+  - 『[Firefox OS ビルドの必要条件](https://developer.mozilla.org/ja/docs/Mozilla/Boot_to_Gecko/B2G_build_prerequisites)』で先に環境を整える。
 
   ```
   git clone git://github.com/mozilla-b2g/B2G.git
@@ -98,7 +97,17 @@
   ./config.sh flame
   ```
 
+  - https://developer.mozilla.org/ja/docs/Mozilla/Boot_to_Gecko/Preparing_for_your_first_B2G_build
 
 ## 動的解析（デバッグ）
-ややこしいものは動かして調べたほうが早い。
+ややこしいものは動かしながら調べたほうが早い。
+
+- Gaia
+  - WebIDE で System アプリや標準アプリ（認定アプリ）のデバッグが可能。
+
+- (参考) [Firefox OSをデバッグする](https://developer.mozilla.org/ja/Firefox_OS/Debugging)
+
+## 参考情報
+
+- [Mozillaにおけるビルドインフラ](http://www.slideshare.net/djraven/mozilla-15457768) ... by 加藤さん
 
