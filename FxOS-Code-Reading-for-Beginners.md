@@ -1,4 +1,6 @@
-# そもそも Firefox OS って何だっけ？...な場合
+# Firefox OS コードリーディング入門ノウハウ
+
+## そもそも Firefox OS って何だっけ？...な場合
 このあたりを一通り読んで概念を理解しとくと良いかも。
 
 - [『つくろう！Firefox OS アプリ』](http://www.slideshare.net/chikoski/firefox-os-43867933) by 清水さん
@@ -8,7 +10,7 @@
 - [『パーミッション』@MDN](https://developer.mozilla.org/ja/Apps/App_permissions)
 - [『Web Activity』@MDN](https://developer.mozilla.org/ja/docs/Web/API/Web_Activities)
 
-# どこを読む？
+## どこを読む？
 - Gaia
   - UI の実装。
   - HTML/CSS/JavaScript だけの世界。
@@ -19,7 +21,7 @@
   - C/C++ がいっぱい。
   - WebAPI の定義（WebIDL）や仕組み。 
 
-# クロスリファレンス
+## クロスリファレンス
 
 ブラウザだけでソースが読めるし、シンボルで飛べるし、URL もメモれる。。。
 
@@ -51,7 +53,7 @@
   - ビルドすることで生成されるファイルもインデックスされている。
   - idl バイディングとか追うのに役立つ。...けど、追おうと思わないほうが幸せらしい。
 
-# アプリを作る人が見ると良さそうな所
+## アプリを作る人が見ると良さそうな所
 - WebIDL
   - WebAPI のインターフェース定義
   - http://mxr.mozilla.org/mozilla-central/source/dom/webidl/
@@ -68,14 +70,14 @@
   - http://mxr.mozilla.org/gaia/source/apps/
   - WebAPI の実践的な使い方。
 
-# アーキテクチャ
+## アーキテクチャ
 やみくもに読むよりアーキテクチャを把握しておいたほうが楽。
 
 - (ネ申)  [『Firefox OSアーキテクチャクイックツアー』](https://prezi.com/dxbgeptaxqtb/firefox-os/)  by 藪下さん
 - (ネ申)  [各種アーキテクチャ図](https://github.com/sotaroikeda/firefox-diagrams/wiki/Firefox-Diagrams) by 池田さん
 - [system アプリ](http://www.slideshare.net/YiFanLiao/system-browser)
 
-# ソースの落とし方
+## ソースの落とし方
 - Gaia だけ
 
   ```
@@ -90,6 +92,6 @@
   ./config.sh flame
   ```
 
-# 動的解析（デバッグ）
+## 動的解析（デバッグ）
 ややこしいものは動かして調べたほうが早い。
 
