@@ -27,7 +27,7 @@
 
 ## クロスリファレンス
 
-ブラウザだけでソースが読めるし、シンボルで飛べるし、URL もメモれる。。。
+ブラウザだけでソースが読めて、ソース上の位置を URL でメモれる。。。
 
 - MXR
   - http://mxr.mozilla.org/
@@ -46,7 +46,6 @@
     - 例) ext:webidl path:Camera
   - 入力フィールド右端の “Filters” をクリックするとフィルタの一覧が見られる。
     - 残念ながら「function」フィルタとかは JavaScript には効かない。
-    - なので JS は飛べない。(C は飛べる)
   - Gecko の最新ソース (Mozilla Central) のみ。Gaia はない。
   - 参考
     - https://wiki.mozilla.org/DXR
@@ -109,5 +108,5 @@
 
 ## 参考情報
 
-- [Mozillaにおけるビルドインフラ](http://www.slideshare.net/djraven/mozilla-15457768) ... by 加藤さん
+- [『Mozillaにおけるビルドインフラ』](http://www.slideshare.net/djraven/mozilla-15457768) ... by 加藤さん
 
